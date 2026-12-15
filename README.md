@@ -51,6 +51,10 @@ restrict which hosts the module can contact.
 
 ## Available modules
 
+Unvetted modules are kept separately on the `unsupported` branch under
+`Unsupported/`. Install **Unsupported Module Shop** to include that catalog
+in the module browser.
+
 For single-file modules, use `Right Click + Save As` on the links below to save them
 to your `Modules` folder. For folder modules, follow their setup instructions.
 
