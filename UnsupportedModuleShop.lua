@@ -6,7 +6,7 @@ t.ModuleInfo = {
 	Author = "Crash Cringle",
 	Version = "1.0.0",
 	Updated = "2026-12-15",
-	RequiredHosts = { "api.github.com" },
+	RequiredHosts = { "api.github.com", "raw.githubusercontent.com" },
 	Requirements = { Game = "ITGmania" },
 }
 
