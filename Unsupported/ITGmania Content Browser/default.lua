@@ -153,6 +153,7 @@ module.ModuleInfo = {
 	Description = "Browse, preview, download, and manage song packs from within ITGmania.",
 	Author = "GregTech (Rosewood)",
 	Version = "0.17.0",
+	Updated = "2026-12-15",
 	RequiredHosts = {
 		"stepmaniaonline.net",
 		"api.arrowcloud.dance",
