@@ -5,6 +5,7 @@ t.ModuleInfo = {
 	Description = "Adds unvetted modules to the module browser. These modules are unsupported; install them at your own risk.",
 	Author = "Crash Cringle",
 	Version = "1.0.0",
+	Updated = "2026-12-15",
 	RequiredHosts = { "api.github.com" },
 	Requirements = { Game = "ITGmania" },
 }
